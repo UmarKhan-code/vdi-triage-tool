@@ -1,0 +1,8 @@
+Id,Title,Platform,Pool,Users,Urgency
+INC001,Session frozen,Citrix,CTX-HR,1,Medium
+INC002,Cannot sign in after MFA change,AVD,AVD-Finance,1,High
+INC003,Cannot connect to desktop,AVD,AVD-Finance,12,High
+INC004,Black screen while connecting,AVD,AVD-Finance,4,High
+INC005,Temporary profile loaded,AVD,AVD-Sales,1,Medium
+INC006,Cloud PC very slow,W365,W365-Dev,1,Low
+INC007,Outlook keeps crashing,Citrix,CTX-HR,3,Medium
